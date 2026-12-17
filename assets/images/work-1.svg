@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160f1a"/>
+      <stop offset="0.5" stop-color="#402a1b"/>
+      <stop offset="1" stop-color="#8a5320"/>
+    </linearGradient>
+    <radialGradient id="g1a" cx="0.72" cy="0.32" r="0.62">
+      <stop offset="0" stop-color="#ffd28a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffd28a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g1b" cx="0.2" cy="0.75" r="0.55">
+      <stop offset="0" stop-color="#7fd8c6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#7fd8c6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig1" cx="0.5" cy="0.5" r="0.78">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="noise1"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <rect width="800" height="450" fill="url(#g1a)"/>
+  <rect width="800" height="450" fill="url(#g1b)"/>
+  <g filter="url(#blur1)">
+    <circle cx="610" cy="130" r="64" fill="#ffd28a" opacity="0.4"/>
+    <circle cx="705" cy="300" r="46" fill="#ffb35c" opacity="0.3"/>
+    <circle cx="170" cy="120" r="54" fill="#7fd8c6" opacity="0.22"/>
+    <circle cx="360" cy="360" r="70" fill="#ff9e5c" opacity="0.18"/>
+  </g>
+  <path d="M0 320 Q 280 240 520 300 T 800 250" stroke="#ffd9a0" stroke-width="2" fill="none" opacity="0.45"/>
+  <path d="M0 356 Q 320 296 560 328 T 800 300" stroke="#7fd8c6" stroke-width="1.5" fill="none" opacity="0.32"/>
+  <path d="M0 250 Q 240 300 480 250 T 800 280" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.12"/>
+  <rect width="800" height="450" fill="url(#vig1)"/>
+  <rect width="800" height="450" filter="url(#noise1)" opacity="0.07"/>
+</svg>
