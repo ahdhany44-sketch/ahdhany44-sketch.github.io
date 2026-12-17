@@ -47,6 +47,7 @@
 
   let scrubbing = false;
   function setScrubber(x) {
+    if (!scrubberTrack) return;
     const rect = scrubberTrack.getBoundingClientRect();
     let pct = ((x - rect.left) / rect.width) * 100;
     pct = Math.max(0, Math.min(100, pct));

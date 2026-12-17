@@ -40,13 +40,15 @@
   <header class="hero" id="hero">
     <!-- Editor top bar -->
     <div class="editor-bar">
-      <div class="editor-brand">
-        <div class="dot red"></div>
-        <div class="dot yellow"></div>
-        <div class="dot green"></div>
-        <span>FINAL CUT · AHD HANY</span>
+      <div class="container editor-bar-inner">
+        <div class="editor-brand">
+          <div class="dot red"></div>
+          <div class="dot yellow"></div>
+          <div class="dot green"></div>
+          <span>FINAL CUT · AHD HANY</span>
+        </div>
+        <div class="editor-time" id="heroTime">00:00:00:00</div>
       </div>
-      <div class="editor-time" id="heroTime">00:00:00:00</div>
     </div>
 
     <div class="container hero-inner">
@@ -67,7 +69,7 @@
         </p>
         <div class="hero-cta">
           <a href="#works" class="btn btn-primary">View My Reel</a>
-          <a href="https://drive.google.com/file/d/19a35PafXhn1Uhnj_lDU2ZC0XmD6XSDG0/preview" target="_blank" class="btn btn-outline">Watch Intro</a>
+          <a href="https://drive.google.com/file/d/19a35PafXhn1Uhnj_lDU2ZC0XmD6XSDG0/preview" target="_blank" rel="noopener" class="btn btn-outline">Watch Intro</a>
         </div>
         <div class="hero-stats">
           <div class="stat"><b>4+</b><span>Years</span></div>
@@ -279,16 +281,16 @@
         <div class="contact-form-wrap">
           <form class="contact-form" id="contactForm">
             <div class="form-group">
-              <label>Name</label>
-              <input type="text" name="name" placeholder="Your name" required>
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
             </div>
             <div class="form-group">
-              <label>Email</label>
-              <input type="email" name="email" placeholder="you@example.com" required>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
             </div>
             <div class="form-group">
-              <label>Project Type</label>
-              <select name="project" required>
+              <label for="project">Project Type</label>
+              <select id="project" name="project" required>
                 <option value="">Select...</option>
                 <option value="video">Video Editing</option>
                 <option value="photo">Photography</option>
@@ -297,8 +299,8 @@
               </select>
             </div>
             <div class="form-group">
-              <label>Message</label>
-              <textarea name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
             </div>
             <button type="submit" class="btn btn-primary btn-full">Send Message</button>
             <p class="form-note" id="formStatus"></p>
@@ -316,21 +318,21 @@
             <span class="info-icon">📱</span>
             <div>
               <strong>Phone</strong>
-              <a href="https://wa.me/201146346462" target="_blank">01146346462</a>
+              <a href="https://wa.me/201146346462" target="_blank" rel="noopener">01146346462</a>
             </div>
           </div>
           <div class="info-card">
             <span class="info-icon">📸</span>
             <div>
               <strong>Instagram</strong>
-              <a href="https://www.instagram.com/_ahddd_1" target="_blank">@_ahddd_1</a>
+              <a href="https://www.instagram.com/_ahddd_1" target="_blank" rel="noopener">@_ahddd_1</a>
             </div>
           </div>
           <div class="info-card">
             <span class="info-icon">💼</span>
             <div>
               <strong>LinkedIn</strong>
-              <a href="https://www.linkedin.com/in/ahd-hany-4a14882b5" target="_blank">Ahd Hany Refaat</a>
+              <a href="https://www.linkedin.com/in/ahd-hany-4a14882b5" target="_blank" rel="noopener">Ahd Hany Refaat</a>
             </div>
           </div>
         </div>
@@ -339,7 +341,7 @@
   </section>
 
   <footer class="footer">
-    <div class="container">
+    <div class="container footer-inner">
       <p>© <span id="year">2026</span> Ahd Hany Refaat. All rights reserved.</p>
       <p class="footer-note">Built with keyframes and caffeine.</p>
     </div>
