@@ -5,219 +5,262 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <title>Ahd Hany Refaat | Video Editor & Photographer</title>
-  <meta name="description" content="Portfolio of Ahd Hany Refaat — video editor and photographer. Cinematic storytelling through editing, sound design, and typography.">
+  <meta name="description" content="Cinematic video editing and photography portfolio by Ahd Hany Refaat. Raw footage turned into stories.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <!-- ======================== NAV ======================== -->
-  <nav class="nav" aria-label="Main navigation">
+  <nav class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#" class="logo" aria-label="Ahd Hany Home">
+      <a href="#" class="logo" aria-label="Home">
         <span class="logo-mark">AHR</span>
         <span class="logo-name">Ahd Hany</span>
       </a>
       <ul class="nav-list" role="menubar">
         <li role="none"><a href="#about" role="menuitem">About</a></li>
         <li role="none"><a href="#works" role="menuitem">Works</a></li>
+        <li role="none"><a href="#process" role="menuitem">Process</a></li>
         <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
         <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
       </ul>
-      <div class="nav-status">
-        <span class="rec"></span>
-        <span class="rec-text">LIVE · PORTFOLIO</span>
+      <div class="nav-right">
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <a href="#contact" class="btn btn-small btn-outline">Hire Me</a>
       </div>
     </div>
   </nav>
 
-  <!-- ======================== HERO (Editor header) ======================== -->
+  <!-- ======================== HERO (Editor Suite) ======================== -->
   <header class="hero" id="hero">
-    <div class="hero-ruler">
-      <div class="ruler-ticks" aria-hidden="true"></div>
-      <div class="playhead" aria-label="Timeline playhead"></div>
-      <div class="timecode" id="timecode">00:00:00</div>
+    <!-- Editor top bar -->
+    <div class="editor-bar">
+      <div class="editor-brand">
+        <div class="dot red"></div>
+        <div class="dot yellow"></div>
+        <div class="dot green"></div>
+        <span>FINAL CUT · AHD HANY</span>
+      </div>
+      <div class="editor-time" id="heroTime">00:00:00:00</div>
     </div>
 
     <div class="container hero-inner">
-      <div class="hero-content">
-        <span class="hero-tag">
-          <span class="tag-dot"></span>
-          Available for cinematic projects
+      <div class="hero-left">
+        <span class="hero-badge">
+          <span class="badge-dot"></span>
+          Now Editing · Cinematic Stories
         </span>
         <h1 class="hero-title" id="heroTitle">
-          <span class="word" data-word="Hi,">Hi,</span>
-          <span class="word" data-word="I'm">I'm</span>
-          <span class="word" data-word="Ahd">Ahd</span>
-          <span class="word" data-word="Hany">Hany</span>
-          <span class="grad">Refaat</span>
+          <span class="word" data-word="I">I</span>
+          <span class="word" data-word="cut">cut</span>
+          <span class="word" data-word="stories.">stories.</span>
+          <span class="grad">Frame by Frame.</span>
         </h1>
         <h2 class="hero-role">Video Editor <span class="dot">·</span> Photographer</h2>
         <p class="hero-desc">
-          I turn raw footage into stories that feel cinematic. Editing, sound design, typography, voice over — every frame cut with purpose.
+          I turn raw footage into cinematic experiences. Precision cutting, sound design, typography, and color — every second matters.
         </p>
         <div class="hero-cta">
-          <a href="#works" class="btn btn-primary">View My Work</a>
-          <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+          <a href="#works" class="btn btn-primary">View My Reel</a>
+          <a href="https://drive.google.com/file/d/19a35PafXhn1Uhnj_lDU2ZC0XmD6XSDG0/preview" target="_blank" class="btn btn-outline">Watch Intro</a>
         </div>
-        <div class="hero-meta">
-          <span><b>4+</b> Years Editing</span>
-          <span><b>15+</b> Teams</span>
-          <span><b>100%</b> Commitment</span>
+        <div class="hero-stats">
+          <div class="stat"><b>4+</b><span>Years</span></div>
+          <div class="stat"><b>15+</b><span>Teams</span></div>
+          <div class="stat"><b>100%</b><span>Commitment</span></div>
         </div>
       </div>
 
-      <div class="hero-preview">
-        <div class="monitor">
-          <div class="monitor-corners"></div>
-          <div class="monitor-glare"></div>
-          <img src="assets/images/photo.jpg" alt="Ahd Hany Refaat — photographer portrait" class="monitor-img" loading="lazy">
-          <div class="monitor-overlay">
-            <span class="rec-badge">REC</span>
-            <span class="frame-info">1920 × 1080 · 24fps</span>
+      <div class="hero-right">
+        <div class="preview-wrap reveal">
+          <div class="preview-monitor">
+            <div class="monitor-corners"></div>
+            <img src="assets/images/photo.jpg" alt="Ahd Hany Refaat portrait" class="monitor-img" loading="lazy">
+            <div class="preview-overlay">
+              <span class="rec">● REC</span>
+              <span class="res">1920 × 1080 · 24fps</span>
+            </div>
+            <div class="scrubber">
+              <div class="scrubber-track"></div>
+              <div class="scrubber-fill" id="scrubberFill"></div>
+              <div class="scrubber-handle" id="scrubberHandle"></div>
+            </div>
           </div>
+          <p class="monitor-caption">Source Monitor · Portrait</p>
         </div>
-        <p class="monitor-caption">Preview · Portrait</p>
       </div>
     </div>
   </header>
 
   <!-- ======================== ABOUT ======================== -->
-  <section class="about" id="about" aria-labelledby="aboutTitle">
+  <section class="about" id="about">
     <div class="container">
-      <div class="section-head">
-        <h2 class="section-title" id="aboutTitle">About <span class="grad">Me</span></h2>
-        <p class="section-sub">A little bit about who I am</p>
+      <div class="section-head reveal">
+        <h2 class="section-title">About <span class="grad">Me</span></h2>
+        <p class="section-sub">Behind the cut</p>
       </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>I'm Ahd, a STEM graduate and currently an engineering student. For the past four years I've been producing videos, and editing is where I feel most at home.</p>
-          <p>I've volunteered with more than 15 teams, which taught me how to collaborate, meet deadlines, and adapt to different creative styles.</p>
-          <p>What sets me apart is that I genuinely love what I make. I approach every project with a mindset of learning and practicing my skills. Committed, disciplined, and improving daily.</p>
+      <div class="about-grid reveal">
+        <div class="about-image">
+          <div class="image-frame">
+            <img src="assets/images/photo.jpg" alt="Ahd Hany Refaat" loading="lazy">
+            <div class="frame-glare"></div>
+          </div>
+          <div class="image-caption">Editor at work</div>
         </div>
-        <div class="about-stats reveal">
-          <div class="stat-card">
-            <b class="grad">4+</b><span>Years of Experience</span>
+        <div class="about-content">
+          <h3>I'm Ahd, <span class="grad">a storyteller.</span></h3>
+          <p>STEM graduate and engineering student by day, video editor and photographer by passion. For over four years, I've been cutting raw footage into stories that breathe, move, and connect.</p>
+          <p>I've collaborated with more than 15 teams, learned to meet tight deadlines, and adapt to any creative style. What drives me isn't just the final cut — it's the rhythm, the emotion, and the discipline behind every frame.</p>
+          <div class="about-tags">
+            <span class="tag">Storytelling</span>
+            <span class="tag">Rhythm & Timing</span>
+            <span class="tag">Color Grading</span>
+            <span class="tag">Sound Design</span>
           </div>
-          <div class="stat-card">
-            <b class="grad">15+</b><span>Teams Volunteered With</span>
-          </div>
-          <div class="stat-card">
-            <b class="grad">4+</b><span>Editing Tools</span>
-          </div>
-          <div class="stat-card">
-            <b class="grad">100%</b><span>Commitment</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="intro-video reveal">
-        <h3>Get to <span class="grad">Know Me</span></h3>
-        <p class="cap">A short introduction video</p>
-        <div class="frame">
-          <iframe
-            src="https://drive.google.com/file/d/19a35PafXhn1Uhnj_lDU2ZC0XmD6XSDG0/preview"
-            allow="autoplay; fullscreen"
-            allowfullscreen
-            loading="lazy"
-            title="Introduction video"
-          ></iframe>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ======================== WORKS (Timeline clips) ======================== -->
-  <section class="works" id="works" aria-labelledby="worksTitle">
+  <!-- ======================== WORKS (Timeline Clips) ======================== -->
+  <section class="works" id="works">
     <div class="container">
-      <div class="section-head">
-        <h2 class="section-title" id="worksTitle">Selected <span class="grad">Works</span></h2>
-        <p class="section-sub">A couple of projects I'm proud of</p>
+      <div class="section-head reveal">
+        <h2 class="section-title">Selected <span class="grad">Works</span></h2>
+        <p class="section-sub">Projects I've cut and graded</p>
       </div>
 
-      <div class="timeline" aria-label="Works timeline">
+      <div class="timeline-grid">
         <div class="timeline-line" aria-hidden="true"></div>
 
-        <!-- Work 1 -->
+        <!-- Clip 1 -->
         <article class="clip reveal" data-delay="0">
           <div class="clip-thumb">
-            <div class="clip-play">
-              <a href="https://drive.google.com/file/d/1BskcEu0dPmngbVEAQtjq-ipp2S_xdnVy/view?usp=drivesdk" target="_blank" rel="noopener">▶</a>
+            <div class="clip-media">
+              <div class="waveform"></div>
             </div>
-            <span class="clip-label">Creative Edit</span>
+            <a href="https://drive.google.com/file/d/1BskcEu0dPmngbVEAQtjq-ipp2S_xdnVy/view?usp=drivesdk" target="_blank" rel="noopener" class="clip-play">
+              <span>▶</span>
+            </a>
+            <span class="clip-tag">Creative Edit</span>
           </div>
           <div class="clip-body">
             <small class="clip-kind">Creative Edit</small>
             <h3 class="clip-title">Express Yourself Creatively</h3>
-            <p class="clip-desc">A creative video built around expressive editing, smooth transitions, sound effects, typography, and voice over.</p>
-            <a href="https://drive.google.com/file/d/1BskcEu0dPmngbVEAQtjq-ipp2S_xdnVy/view?usp=drivesdk" class="clip-link" target="_blank" rel="noopener">Watch Video → <span class="arrow">→</span></a>
+            <p class="clip-desc">Expressive editing, smooth transitions, sound design, typography, and voice over woven into one cinematic piece.</p>
+            <a href="https://drive.google.com/file/d/1BskcEu0dPmngbVEAQtjq-ipp2S_xdnVy/view?usp=drivesdk" class="clip-link" target="_blank" rel="noopener">Watch Clip <span class="arrow">→</span></a>
           </div>
         </article>
 
-        <!-- Work 2 -->
+        <!-- Clip 2 -->
         <article class="clip reveal" data-delay="120">
           <div class="clip-thumb">
-            <div class="clip-play">
-              <a href="https://drive.google.com/file/d/16I54Mv7EIgbFz36Wmhg87l74LRW8JMkv/view?usp=drivesdk" target="_blank" rel="noopener">▶</a>
+            <div class="clip-media">
+              <div class="waveform"></div>
             </div>
-            <span class="clip-label">Promo / Announcement</span>
+            <a href="https://drive.google.com/file/d/16I54Mv7EIgbFz36Wmhg87l74LRW8JMkv/view?usp=drivesdk" target="_blank" rel="noopener" class="clip-play">
+              <span>▶</span>
+            </a>
+            <span class="clip-tag">Promo / Ad</span>
           </div>
           <div class="clip-body">
             <small class="clip-kind">Promo / Announcement</small>
-            <h3 class="clip-title">Content Creation Competition Ad</h3>
-            <p class="clip-desc">An announcement video promoting a content creation competition, built with dynamic editing, sound design, custom fonts, and a clear script.</p>
-            <a href="https://drive.google.com/file/d/16I54Mv7EIgbFz36Wmhg87l74LRW8JMkv/view?usp=drivesdk" class="clip-link" target="_blank" rel="noopener">Watch Video → <span class="arrow">→</span></a>
+            <h3 class="clip-title">Content Creation Competition</h3>
+            <p class="clip-desc">Dynamic promo built with custom fonts, sound design, and a clear script to announce a content creation competition.</p>
+            <a href="https://drive.google.com/file/d/16I54Mv7EIgbFz36Wmhg87l74LRW8JMkv/view?usp=drivesdk" class="clip-link" target="_blank" rel="noopener">Watch Clip <span class="arrow">→</span></a>
           </div>
         </article>
 
-        <!-- Work 3 -->
+        <!-- Clip 3 -->
         <article class="clip reveal" data-delay="240">
           <div class="clip-thumb">
-            <div class="clip-play">
-              <a href="https://drive.google.com/file/d/17yudH4zTyLUn0dtmQrgoSQcvJ-rT-GOC/view?usp=drive_link" target="_blank" rel="noopener">▶</a>
+            <div class="clip-media">
+              <div class="waveform"></div>
             </div>
-            <span class="clip-label">Creative Concept</span>
+            <a href="https://drive.google.com/file/d/17yudH4zTyLUn0dtmQrgoSQcvJ-rT-GOC/view?usp=drive_link" target="_blank" rel="noopener" class="clip-play">
+              <span>▶</span>
+            </a>
+            <span class="clip-tag">Concept Film</span>
           </div>
           <div class="clip-body">
             <small class="clip-kind">Creative Concept</small>
             <h3 class="clip-title">Failure as Fuel</h3>
-            <p class="clip-desc">A creative piece that compares failure to fuel, and support to the thing that keeps you going, just like renewable energy that never runs out.</p>
-            <a href="https://drive.google.com/file/d/17yudH4zTyLUn0dtmQrgoSQcvJ-rT-GOC/view?usp=drive_link" class="clip-link" target="_blank" rel="noopener">Watch Video → <span class="arrow">→</span></a>
+            <p class="clip-desc">A metaphorical piece comparing failure to renewable fuel — support keeps you going, just like energy that never runs out.</p>
+            <a href="https://drive.google.com/file/d/17yudH4zTyLUn0dtmQrgoSQcvJ-rT-GOC/view?usp=drive_link" class="clip-link" target="_blank" rel="noopener">Watch Clip <span class="arrow">→</span></a>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PROCESS ======================== -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">My <span class="grad">Process</span></h2>
+        <p class="section-sub">From raw footage to final cut</p>
+      </div>
+      <div class="process-steps reveal">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-line"></div>
+          <h3>Discovery</h3>
+          <p>Understanding your vision, the story, and the emotion you want the audience to feel.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-line"></div>
+          <h3>Assembly</h3>
+          <p>Organizing footage, selecting the best takes, and building the narrative structure.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-line"></div>
+          <h3>Refinement</h3>
+          <p>Precision cutting, pacing, sound design, color grading, and typography.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">04</div>
+          <div class="step-line"></div>
+          <h3>Delivery</h3>
+          <p>Final review, export in optimal settings, and delivery ready for your audience.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ======================== SKILLS ======================== -->
-  <section class="skills" id="skills" aria-labelledby="skillsTitle">
+  <section class="skills" id="skills">
     <div class="container">
-      <div class="section-head">
-        <h2 class="section-title" id="skillsTitle">Skills & <span class="grad">Tools</span></h2>
-        <p class="section-sub">What I work with</p>
+      <div class="section-head reveal">
+        <h2 class="section-title">Skills & <span class="grad">Tools</span></h2>
+        <p class="section-sub">What I work with daily</p>
       </div>
       <div class="skills-grid reveal">
-        <div>
+        <div class="skill-col">
           <h3>Software</h3>
           <div class="chips">
             <span class="chip">DaVinci Resolve</span>
             <span class="chip">Adobe Premiere Pro</span>
             <span class="chip">CapCut</span>
-            <span class="chip">VN</span>
+            <span class="chip">VN Editor</span>
             <span class="chip">After Effects</span>
           </div>
         </div>
-        <div>
-          <h3>Skills</h3>
+        <div class="skill-col">
+          <h3>Craft</h3>
           <div class="chips">
             <span class="chip chip-p">Video Editing</span>
-            <span class="chip chip-p">Sound Effects</span>
-            <span class="chip chip-p">Fonts & Typography</span>
+            <span class="chip chip-p">Sound Design</span>
+            <span class="chip chip-p">Color Grading</span>
+            <span class="chip chip-p">Typography</span>
             <span class="chip chip-p">Scriptwriting</span>
             <span class="chip chip-p">Voice Over</span>
-            <span class="chip chip-p">Data Organization</span>
             <span class="chip chip-p">Photography</span>
           </div>
         </div>
@@ -226,27 +269,79 @@
   </section>
 
   <!-- ======================== CONTACT ======================== -->
-  <section class="contact" id="contact" aria-labelledby="contactTitle">
+  <section class="contact" id="contact">
     <div class="container">
       <div class="section-head reveal">
-        <h2 class="section-title" id="contactTitle">Let's Create <span class="grad">Together</span></h2>
-        <p class="section-sub">Have a project in mind? Reach out!</p>
+        <h2 class="section-title">Let's <span class="grad">Create</span></h2>
+        <p class="section-sub">Have a project? Reach out.</p>
       </div>
-      <div class="contact-list reveal">
-        <a href="mailto:ahdhany411@gmail.com" class="contact-link">✉️ ahdhany411@gmail.com</a>
-        <a href="https://wa.me/201146346462" class="contact-link" target="_blank" rel="noopener">📱 01146346462</a>
-        <a href="https://www.linkedin.com/in/ahd-hany-4a14882b5" class="contact-link" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://www.instagram.com/_ahddd_1" class="contact-link" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.facebook.com/share/1ZStUvfiqk/" class="contact-link" target="_blank" rel="noopener">Facebook</a>
+      <div class="contact-grid reveal">
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label>Project Type</label>
+              <select name="project" required>
+                <option value="">Select...</option>
+                <option value="video">Video Editing</option>
+                <option value="photo">Photography</option>
+                <option value="both">Both</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-note" id="formStatus"></p>
+          </form>
+        </div>
+        <div class="contact-info">
+          <div class="info-card">
+            <span class="info-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:ahdhany411@gmail.com">ahdhany411@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">📱</span>
+            <div>
+              <strong>Phone</strong>
+              <a href="https://wa.me/201146346462" target="_blank">01146346462</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">📸</span>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://www.instagram.com/_ahddd_1" target="_blank">@_ahddd_1</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">💼</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <a href="https://www.linkedin.com/in/ahd-hany-4a14882b5" target="_blank">Ahd Hany Refaat</a>
+            </div>
+          </div>
+        </div>
       </div>
-      <p class="cinematic reveal">Editing is not just cutting — it's rhythm, emotion, and timing.</p>
     </div>
   </section>
 
   <footer class="footer">
     <div class="container">
       <p>© <span id="year">2026</span> Ahd Hany Refaat. All rights reserved.</p>
-      <p class="footer-note">Built with ❤️ and a lot of keyframes.</p>
+      <p class="footer-note">Built with keyframes and caffeine.</p>
     </div>
   </footer>
 
